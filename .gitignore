@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+*.zip
+
+# Model weights
+*.pth
+*.pt
+
+# Mac
+.DS_Store
+
+# Secrets
+.env
+.kaggle/
